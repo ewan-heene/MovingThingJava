@@ -18,14 +18,8 @@ public class Robot {
         this.homeY = yPosition;
     }
 
-
-    //left
-    public void turnLeft() {
-
-    }
-
-    //right
-    public void turnRight() {
+    //turn
+    public void turn() {
 
     }
 
