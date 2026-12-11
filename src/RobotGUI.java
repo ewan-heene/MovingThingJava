@@ -28,11 +28,9 @@ public class RobotGUI {
         JButton backButton = new JButton("Move Back");
         JButton resetButton = new JButton("Reset");
 
-        // Create the output labels
         coordinatesLabel = new JLabel();
         directionLabel = new JLabel();
 
-        // Create the control panel
         JPanel controls = new JPanel();
 
         controls.add(leftButton);
@@ -41,13 +39,11 @@ public class RobotGUI {
         controls.add(backButton);
         controls.add(resetButton);
 
-        // Create the output panel
         JPanel output = new JPanel();
 
         output.add(coordinatesLabel);
         output.add(directionLabel);
 
-        // Add components to the window
         frame.add(simulationPanel, BorderLayout.CENTER);
         frame.add(controls, BorderLayout.SOUTH);
         frame.add(output, BorderLayout.NORTH);
@@ -80,7 +76,7 @@ public class RobotGUI {
             updateDisplay();
         });
 
-        // Display initial values
+        // Display values
         updateDisplay();
 
         frame.pack();
@@ -115,7 +111,7 @@ public class RobotGUI {
         updateDisplay();
     }
 
-    // Update the coordinates, direction and drawing
+    // Update the coordinates
     private void updateDisplay() {
 
         coordinatesLabel.setText(
