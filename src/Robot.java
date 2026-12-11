@@ -1,25 +1,25 @@
+
 public class Robot {
 
-
-    // the private data items
+    // Private data items
     private int xPosition;
     private int yPosition;
     private String direction;
     private int homeX;
     private int homeY;
 
-
-    //constructor
-    public Robot(int xPosition, int yPosition, String direction, int homeX, int homeY) {
+    // Constructor
+    public Robot(int xPosition, int yPosition, String direction) {
         this.xPosition = xPosition;
         this.yPosition = yPosition;
         this.direction = direction;
-        this.homeX = xPosition;
-        this.homeY = yPosition;
+
+        // Save the starting position
+        homeX = xPosition;
+        homeY = yPosition;
     }
 
-
-    //left
+    // Turn the robot left
     public void turnLeft() {
         switch (direction) {
             case "N": direction = "W"; break;
@@ -29,7 +29,7 @@ public class Robot {
         }
     }
 
-    //right
+    // Turn the robot right
     public void turnRight() {
         switch (direction) {
             case "N": direction = "E"; break;
@@ -39,17 +39,17 @@ public class Robot {
         }
     }
 
-    //move / move forward
+    // Move forward in the current direction
     public void moveForward() {
         switch (direction) {
             case "N": yPosition -= 20; break;
-            case "E": xPosition += 20; break;
             case "S": yPosition += 20; break;
+            case "E": xPosition += 20; break;
             case "W": xPosition -= 20; break;
         }
     }
 
-    //move back
+    // Move backward in the opposite direction
     public void moveBack() {
         switch (direction) {
             case "N": yPosition += 20; break;
@@ -59,14 +59,14 @@ public class Robot {
         }
     }
 
-    //reset / return home
+    // Return the robot to its starting position
     public void reset() {
         xPosition = homeX;
         yPosition = homeY;
+        direction = "N";
     }
 
-
-    //getters & setters
+    // Getters and setters
     public int getXPosition() {
         return xPosition;
     }
@@ -95,7 +95,15 @@ public class Robot {
         return homeX;
     }
 
+    public void setHomeX(int homeX) {
+        this.homeX = homeX;
+    }
+
     public int getHomeY() {
         return homeY;
+    }
+
+    public void setHomeY(int homeY) {
+        this.homeY = homeY;
     }
 }
