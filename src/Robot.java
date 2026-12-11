@@ -18,14 +18,45 @@ public class Robot {
         this.homeY = yPosition;
     }
 
-    //turn
-    public void turn() {
 
+    //left
+    public void turnLeft() {
+        switch (direction) {
+            case "N": direction = "W"; break;
+            case "W": direction = "S"; break;
+            case "S": direction = "E"; break;
+            case "E": direction = "N"; break;
+        }
+    }
+
+    //right
+    public void turnRight() {
+        switch (direction) {
+            case "N": direction = "E"; break;
+            case "E": direction = "S"; break;
+            case "S": direction = "W"; break;
+            case "W": direction = "N"; break;
+        }
     }
 
     //move / move forward
     public void moveForward() {
+        switch (direction) {
+            case "N": yPosition -= 20; break;
+            case "E": xPosition += 20; break;
+            case "S": yPosition += 20; break;
+            case "W": xPosition -= 20; break;
+        }
+    }
 
+    //move back
+    public void moveBack() {
+        switch (direction) {
+            case "N": yPosition += 20; break;
+            case "S": yPosition -= 20; break;
+            case "E": xPosition -= 20; break;
+            case "W": xPosition += 20; break;
+        }
     }
 
     //reset / return home
@@ -36,7 +67,6 @@ public class Robot {
 
 
     //getters & setters
-
     public int getXPosition() {
         return xPosition;
     }
