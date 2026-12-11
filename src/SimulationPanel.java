@@ -2,7 +2,6 @@ import javax.swing.*;
 import java.awt.*;
 
 public class SimulationPanel extends JPanel {
-
     private Robot robot;
 
     // Robot drawing size

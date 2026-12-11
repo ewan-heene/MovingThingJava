@@ -2,7 +2,6 @@ import javax.swing.*;
 import java.awt.*;
 
 public class RobotGUI {
-
     private Robot robot;
     private SimulationPanel simulationPanel;
 

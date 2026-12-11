@@ -1,5 +1,4 @@
 public class Robot {
-
     // Private data items
     private int xPosition;
     private int yPosition;
